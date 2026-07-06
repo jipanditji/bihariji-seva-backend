@@ -1,0 +1,9 @@
+node_modules
+receipts
+.env
+.env.*
+!.env.example
+*.md
+Dockerfile
+.dockerignore
+.git
